@@ -35,6 +35,7 @@ extension UIUX {
         @Published var mealViewNote: Bool = false
         @Published var animatedBackground: Bool = false
         @Published var dontHideButtons: Bool = false
+        @Published var askPodSite: Bool = true
 
         var units: GlucoseUnits = .mmolL
 
@@ -71,6 +72,7 @@ extension UIUX {
             subscribeSetting(\.mealViewNote, on: $mealViewNote) { mealViewNote = $0 }
             subscribeSetting(\.animatedBackground, on: $animatedBackground) { animatedBackground = $0 }
             subscribeSetting(\.dontHideButtons, on: $dontHideButtons) { dontHideButtons = $0 }
+            subscribeSetting(\.askPodSite, on: $askPodSite) { askPodSite = $0 }
 
             subscribeSetting(\.low, on: $low, initial: {
                 let value = max(min($0, 90), 40)
