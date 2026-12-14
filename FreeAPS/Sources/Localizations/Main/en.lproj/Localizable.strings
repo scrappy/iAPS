@@ -4200,3 +4200,11 @@ Enact a temp Basal or a temp target */
 /* --- Apple Health: opt-in logging of sleep and workouts (read only) --- */
 "Log sleep and workouts from Apple Health" = "Log sleep and workouts from Apple Health";
 "Read only. Sleep periods and workouts are written to the app log so that log analysis can tell them apart from settings problems. Read when the app is opened, because Health data is locked while the phone is locked." = "Read only. Sleep periods and workouts are written to the app log so that log analysis can tell them apart from settings problems. Read when the app is opened, because Health data is locked while the phone is locked.";
+/* --- Home: Nightscout failure notice (site has refused every request for more than a day) --- */
+"Nightscout is not accepting data" = "Nightscout is not accepting data";
+"Open Nightscout Settings" = "Open Nightscout Settings";
+"Your Nightscout site answers every request with “Payment Required” (402). The hosting plan has probably run out." = "Your Nightscout site answers every request with “Payment Required” (402). The hosting plan has probably run out.";
+"Your Nightscout site refuses every request (%d). The API secret or token saved in iAPS probably no longer matches the site." = "Your Nightscout site refuses every request (%d). The API secret or token saved in iAPS probably no longer matches the site.";
+"Your Nightscout site answers every request with “Not Found” (%d). The address saved in iAPS is probably wrong, or the site no longer exists." = "Your Nightscout site answers every request with “Not Found” (%d). The address saved in iAPS is probably wrong, or the site no longer exists.";
+"Your Nightscout site answers every request with an error (%d). The site is down or broken." = "Your Nightscout site answers every request with an error (%d). The site is down or broken.";
+"Looping is not affected. iAPS keeps retrying every few minutes, which costs battery and mobile data. Repair the site, or stop iAPS from contacting it until it works again: on the Nightscout screen, turn off both Upload and Fetch, or tap Delete." = "Looping is not affected. iAPS keeps retrying every few minutes, which costs battery and mobile data. Repair the site, or stop iAPS from contacting it until it works again: on the Nightscout screen, turn off both Upload and Fetch, or tap Delete.";
